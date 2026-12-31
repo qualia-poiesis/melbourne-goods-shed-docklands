@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 151040,
-    "path": "\\\\?\\C:\\github\\poiesis\\melbourne-goods-shed-docklands\\dist\\melbourne-goods-shed-docklands.10d",
+    "path": "\\/?/<workspace>/poiesis/melbourne-goods-shed-docklands/dist/melbourne-goods-shed-docklands.10d",
     "sha256": "7b203aaa7e15e877769ec51bde519ae38c1800c62a760b5f087ecf79db3e90e2"
   },
   "textures": {
