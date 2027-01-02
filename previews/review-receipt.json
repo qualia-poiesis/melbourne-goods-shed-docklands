@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 704960,
-    "path": "\\\\?\\C:\\github\\poiesis\\melbourne-goods-shed-docklands\\dist\\melbourne-goods-shed-docklands.10d",
+    "path": "melbourne-goods-shed-docklands/dist/melbourne-goods-shed-docklands.10d",
     "sha256": "211c4e3cfa43ae6e1fc996e8f4aec99abacc054d7671c35b4caa6e5520dbc850"
   },
   "textures": {
     "asset_key": "outputs/melbourne-goods-shed-docklands.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\melbourne-goods-shed-docklands\\dist\\melbourne-goods-shed-docklands.hmc",
+    "hmc_path": "melbourne-goods-shed-docklands/dist/melbourne-goods-shed-docklands.hmc",
     "hmc_sha256": "22f58adbae9cb4c8bc4c8afc2916be2dc57f85769ddd88fedc7c2112be959485",
     "requested": 0,
     "resident": 0
