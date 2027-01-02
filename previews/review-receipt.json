@@ -2,21 +2,21 @@
   "projection": {
     "active_harmonic_order": 12,
     "bounds_max": [
-      183.75,
-      68.27999877929688,
-      183.75
+      187.40870666503906,
+      69.2708740234375,
+      187.40870666503906
     ],
     "bounds_min": [
-      -183.75,
-      0.0,
-      -183.75
+      -187.40870666503906,
+      -0.6988750100135803,
+      -187.40870666503906
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 739.677490234375,
+    "camera_distance": 754.46630859375,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
       0.0,
-      34.13999938964844,
+      34.2859992980957,
       0.0
     ],
     "colors": "canonical-SurfaceReading",
@@ -42,9 +42,9 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
-    "requested_camera_distance": 739.677490234375,
+    "requested_camera_distance": 754.46630859375,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
@@ -52,69 +52,74 @@
     "shadows_available": true,
     "tangents": "absent-renderer-derived",
     "texture_coordinates": "absent",
-    "triangle_count": 8784,
-    "vertex_count": 4478,
+    "triangle_count": 51024,
+    "vertex_count": 25598,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 151040,
-    "path": "\\/?/<workspace>/poiesis/melbourne-goods-shed-docklands/dist/melbourne-goods-shed-docklands.10d",
-    "sha256": "7b203aaa7e15e877769ec51bde519ae38c1800c62a760b5f087ecf79db3e90e2"
+    "bytes": 704960,
+    "path": "\\\\?\\C:\\github\\poiesis\\melbourne-goods-shed-docklands\\dist\\melbourne-goods-shed-docklands.10d",
+    "sha256": "211c4e3cfa43ae6e1fc996e8f4aec99abacc054d7671c35b4caa6e5520dbc850"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "asset_key": "outputs/melbourne-goods-shed-docklands.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\melbourne-goods-shed-docklands\\dist\\melbourne-goods-shed-docklands.hmc",
+    "hmc_sha256": "22f58adbae9cb4c8bc4c8afc2916be2dc57f85769ddd88fedc7c2112be959485",
+    "requested": 0,
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 167394,
-      "camera_distance_applied": 739.677490234375,
-      "camera_distance_requested": 739.677490234375,
+      "bytes": 676288,
+      "camera_distance_applied": 754.46630859375,
+      "camera_distance_requested": 754.46630859375,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
         0.0,
-        34.13999938964844,
+        34.2859992980957,
         0.0
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "12df5bc897027c0d7eb10e5b8b02518c6a740cb7d10ae3cbc9ca70a7e811df6e",
-      "width": 2048
+      "height": 768,
+      "sha256": "1e579bae0ff9aeb18d7aabd5af04fa6573ca572eb7657fc8b0b5548fb70fb3f1",
+      "width": 768
     },
     {
-      "bytes": 155575,
-      "camera_distance_applied": 739.677490234375,
-      "camera_distance_requested": 739.677490234375,
+      "bytes": 675798,
+      "camera_distance_applied": 754.46630859375,
+      "camera_distance_requested": 754.46630859375,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        34.13999938964844,
+        34.2859992980957,
         0.0
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "1f9c87fb99ae30e6203105c3a1ef5e2cc16f86c9a316ddf02bebf8854cd45c05",
-      "width": 2048
+      "height": 768,
+      "sha256": "0b1c6bf6ce775e029d20ac004d9c7fae9134639ae15eafaf62ab760232176210",
+      "width": 768
     },
     {
-      "bytes": 138816,
-      "camera_distance_applied": 739.677490234375,
-      "camera_distance_requested": 739.677490234375,
+      "bytes": 673208,
+      "camera_distance_applied": 754.46630859375,
+      "camera_distance_requested": 754.46630859375,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        34.13999938964844,
+        34.2859992980957,
         0.0
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "7b45cb845b3bcd0e43659949d3a3c69461bbef947650166b79668adb06ada231",
-      "width": 2048
+      "height": 768,
+      "sha256": "00ac5fb22e7fd74e4e46f2b244d4b0c300ee7fb02f5ad1ae92b899ddd9b8bf68",
+      "width": 768
     }
   ]
 }
